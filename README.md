@@ -17,7 +17,7 @@ Seven prayer letters (71–77). Praise in the Rock, the Most High God, thanksgiv
 
 # Published:
 1. GitHub: https://github.com/KJC-DNN/Album140_Living_Water_Letters_71_to_77/releases/tag/140.0.0
-2. Archive: https://archive.org/details/album-140-living-water-main-cover
+2. Archive: album-140-living-water-main-cover
 3. Zenodo: https://doi.org/10.5281/zenodo.25125209
 
 # Instrumental
